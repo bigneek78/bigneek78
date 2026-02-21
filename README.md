@@ -77,10 +77,10 @@ I document engineering labs, reliability experiments, and real-world infrastruct
 
 ## 🤝 Connect With Me
 
-🔗 LinkedIn: https://linkedin.com/in/YOUR-LINK  
-✍️ Medium: https://medium.com/@YOUR-USERNAME  
-🎓 Certifications: https://credly.com/users/YOUR-NAME  
-📫 Email: your.email@domain.com  
+🔗 LinkedIn: https://www.linkedin.com/in/neco-thomas-33908a135  
+✍️ Medium: https://medium.com/@necothomas78
+🎓 Certifications: https://www.credly.com/users/neco-thomas.5199772c  
+📫 Email: bigneek78@gmail.com 
 
 ---
 
