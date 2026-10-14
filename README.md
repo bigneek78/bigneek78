@@ -29,6 +29,12 @@ Senior Systems Engineer focused on cloud infrastructure, platform reliability, a
 
 ## 🧪 Featured Work
 
+### [Project Phoenix — 15 Engineering Work Samples](https://github.com/bigneek78/data-platform-reliability-lab/tree/main/phoenix-engineering-labs)
+
+Executable demonstrations of systems operations, cloud and security evidence, controlled maintenance, recovery verification, and incident handoffs. Each sample pairs code with synthetic fixtures, recorded outputs, assumptions, and team ownership decisions.
+
+**Validation:** 152 local behavioral and CLI tests; [all four Linux/Windows and Python 3.12/3.13 GitHub configurations passed](https://github.com/bigneek78/data-platform-reliability-lab/actions/runs/38492575044). These are AI-assisted demonstration labs with explicit integration limits.
+
 ### 🔹 Cloud Reliability & Platform Engineering Labs
 Hands-on environments demonstrating failure injection, monitoring, resilience patterns, and operational maturity.
 
